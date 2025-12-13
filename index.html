@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DOM Element Creator - Week 15 Practice</title>
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; margin: 24px; }
+    form { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; max-width:640px; align-items: center; }
+    label { display: block; font-size: 0.9rem; }
+    .full { grid-column: 1 / -1; }
+    #preview { margin-top: 18px; padding: 12px; border: 1px dashed #ccc; min-height: 120px; }
+    .created { margin: 6px 0; padding: 8px; border-radius: 4px; }
+    button { padding: 8px 12px; }
+  </style>
+</head>
+<body>
+  <h1>DOM Element Creator</h1>
+  <p>Choose an element type, give it text, then click Add.</p>
+
+  <form id="createForm">
+    <div>
+      <label for="elType">Element type</label>
+      <select id="elType" name="elType">
+        <option value="div">div</option>
+        <option value="p">p</option>
+        <option value="h1">h1</option>
+        <option value="h2">h2</option>
+        <option value="span">span</option>
+        <option value="button">button</option>
+      </select>
+    </div>
+
+    <div>
+      <label for="textContent">Text</label>
+      <input id="textContent" name="textContent" type="text" placeholder="Text" />
+    </div>
+
+    <div>
+      <button type="submit">Add</button>
+    </div>
+  </form>
+
+  <div id="preview">
+    <strong>Output:</strong>
+    <div id="container"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
